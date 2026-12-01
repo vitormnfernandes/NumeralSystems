@@ -4,8 +4,8 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace NumericSystems {
-    internal static class NumericSystems {
+namespace NumeralSystems {
+    internal static class NumeralSystems {
         // Dec2Bin, Bin2Oct
         static public List<int> ConvertDec2Bin(int n) {
             List<int> bits = new List<int>();

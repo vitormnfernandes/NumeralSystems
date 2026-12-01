@@ -1,4 +1,4 @@
-﻿namespace NumericSystems
+﻿namespace NumeralSystems
 {
     partial class Form1
     {

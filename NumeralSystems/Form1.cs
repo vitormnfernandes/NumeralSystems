@@ -1,4 +1,4 @@
-namespace NumericSystems
+namespace NumeralSystems
 {
     public partial class Form1 : Form {
         public Form1() {
@@ -12,7 +12,7 @@ namespace NumericSystems
         private void btn_ConvertDec2Bin_Click(object sender, EventArgs e) {
             int d = Convert.ToInt32(txt_Decimal.Text);
 
-            List<int> bits = NumericSystems.ConvertDec2Bin(d);
+            List<int> bits = NumeralSystems.ConvertDec2Bin(d);
 
             string s = "";
             foreach (int b in bits) {
@@ -30,7 +30,7 @@ namespace NumericSystems
             }
             bits.Reverse(); // a lista está invertida!
 
-            int d = NumericSystems.ConvertBin2Dec(bits);
+            int d = NumeralSystems.ConvertBin2Dec(bits);
 
             lbl_Dec2Bin_check.Text = d.ToString();
         }
@@ -44,7 +44,7 @@ namespace NumericSystems
             }
             bits.Reverse(); // a lista está invertida!
 
-            int d = NumericSystems.ConvertBin2Dec(bits);
+            int d = NumeralSystems.ConvertBin2Dec(bits);
 
             lbl_Bin2Dec_result.Text = d.ToString();
         }
@@ -52,7 +52,7 @@ namespace NumericSystems
         private void btn_Bin2Dec_check_Click(object sender, EventArgs e) {
             int d = Convert.ToInt32(lbl_Bin2Dec_result.Text);
 
-            List<int> bits = NumericSystems.ConvertDec2Bin(d);
+            List<int> bits = NumeralSystems.ConvertDec2Bin(d);
 
             string s = "";
             foreach (int b in bits) {
@@ -65,7 +65,7 @@ namespace NumericSystems
         private void btn_ConvertDec2Oct_Click(object sender, EventArgs e) {
             int d = Convert.ToInt32(txt_Decimal2.Text);
 
-            List<int> octs = NumericSystems.ConvertDec2Oct(d);
+            List<int> octs = NumeralSystems.ConvertDec2Oct(d);
 
             string s = "";
             foreach (int o in octs) {
@@ -83,7 +83,7 @@ namespace NumericSystems
             }
             octs.Reverse(); // a lista está invertida!
 
-            int d = NumericSystems.ConvertOct2Dec(octs);
+            int d = NumeralSystems.ConvertOct2Dec(octs);
 
             lbl_Dec2Oct_check.Text = d.ToString();
         }
@@ -97,7 +97,7 @@ namespace NumericSystems
             }
             octs.Reverse(); // a lista está invertida!
 
-            int d = NumericSystems.ConvertOct2Dec(octs);
+            int d = NumeralSystems.ConvertOct2Dec(octs);
 
             lbl_Oct2Dec_result.Text = d.ToString();
         }
@@ -105,7 +105,7 @@ namespace NumericSystems
         private void btn_Oct2Dec_check_Click(object sender, EventArgs e) {
             int d = Convert.ToInt32(lbl_Oct2Dec_result.Text);
 
-            List<int> octs = NumericSystems.ConvertDec2Oct(d);
+            List<int> octs = NumeralSystems.ConvertDec2Oct(d);
 
             string s = "";
             foreach (int o in octs) {

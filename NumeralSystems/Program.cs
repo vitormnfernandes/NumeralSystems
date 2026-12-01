@@ -1,4 +1,4 @@
-namespace NumericSystems
+namespace NumeralSystems
 {
     internal static class Program
     {
