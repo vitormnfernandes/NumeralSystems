@@ -46,6 +46,7 @@ This project was developed for educational purposes, demonstrating:
 ![Framework](https://img.shields.io/badge/Framework-.NET-512BD4)
 ![GUI](https://img.shields.io/badge/GUI-Windows%20Forms-0078D4)
 ![Purpose](https://img.shields.io/badge/Purpose-Education-success)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
 
 - **Programming Language:** C#
 - **Framework:** .NET
@@ -54,3 +55,9 @@ This project was developed for educational purposes, demonstrating:
 ---
 
 > This project is intended as an educational resource for learning programming fundamentals and numeral system conversion algorithms.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+You are free to use, modify, and distribute this software for educational, personal, or commercial purposes, subject to the terms of the license.
