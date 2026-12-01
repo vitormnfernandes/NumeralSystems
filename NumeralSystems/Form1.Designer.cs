@@ -59,7 +59,7 @@
             lbl_Title.Name = "lbl_Title";
             lbl_Title.Size = new Size(465, 21);
             lbl_Title.TabIndex = 0;
-            lbl_Title.Text = "NumericSystems (Conversão entre Sistemas de Numeração)";
+            lbl_Title.Text = "NumeralSystems (Conversão entre Sistemas de Numeração)";
             // 
             // lbl_Dec2Bin
             // 
@@ -294,7 +294,7 @@
             Controls.Add(lbl_Dec2Bin);
             Controls.Add(lbl_Title);
             Name = "Form1";
-            Text = "NumericSystems";
+            Text = "NumeralSystems";
             Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();

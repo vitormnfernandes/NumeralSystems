@@ -19,7 +19,7 @@ Each conversion can be verified by performing the reverse operation.
 The application follows the **Separation of Concerns (SoC)** principle:
 
 - **User Interface (UI):** Handles user interaction, input/output (I/O), and the presentation of conversion results.
-- **Processing Logic:** The `NumericSystems` class encapsulates the conversion algorithms in reusable static methods, independently of the graphical user interface.
+- **Processing Logic:** The `NumeralSystems` class encapsulates the conversion algorithms in reusable static methods, independently of the graphical user interface.
 
 This approach promotes:
 
