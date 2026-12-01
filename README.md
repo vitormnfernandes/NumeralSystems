@@ -1,4 +1,4 @@
-# Numeric Systems
+# Numeral Systems
 
 A simple C# Windows Forms application designed to perform and verify conversions between different numeral systems.
 
