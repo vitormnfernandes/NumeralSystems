@@ -2,6 +2,8 @@
 
 A simple C# Windows Forms application designed to perform and verify conversions between different numeral systems.
 
+![NumeralSystems conversion window](images/numeralsystems.png)
+
 ## Features
 
 The application supports bidirectional conversions between the following numeral systems:
