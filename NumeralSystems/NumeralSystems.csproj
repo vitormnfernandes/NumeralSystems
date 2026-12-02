@@ -6,6 +6,21 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
+
+	  <!-- Application information -->
+	  <AssemblyTitle>NumeralSystems</AssemblyTitle>
+	  <Product>NumeralSystems</Product>
+	  <Authors>Vítor M. N. Fernandes</Authors>
+	  <Company>Vítor M. N. Fernandes</Company>
+	  <Copyright>Copyright © 2026 Vítor Fernandes</Copyright>
+	  <Description>Numeral system conversion application</Description>
+
+	  <!-- Version information -->
+	  <Version>1.1.0</Version>
+	  <AssemblyVersion>1.1.0.0</AssemblyVersion>
+	  <FileVersion>1.1.0.0</FileVersion>
+	  <InformationalVersion>1.1.0</InformationalVersion>
+	  <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
   </PropertyGroup>
 
   <ItemGroup>
