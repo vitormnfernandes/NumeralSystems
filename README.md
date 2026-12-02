@@ -18,17 +18,6 @@ The application supports bidirectional conversions between the following numeral
 
 Each conversion can be verified by performing the reverse operation.
 
-## Language Support
-
-The application offers a bilingual user interface:
-
-- **English** (default)
-- **Portuguese (Portugal)** (`pt-PT`)
-
-Users can switch languages using the language selector without restarting the application. The selected language is saved in user settings and restored when the application is opened again.
-
-Interface translations use Windows Forms resource files (`.resx`), keeping localized text separate from the conversion algorithms.
-
 ## Code Structure
 
 The application follows the **Separation of Concerns (SoC)** principle:
@@ -55,6 +44,17 @@ This project was developed for educational purposes, demonstrating:
 - Separation of user interface and processing logic;
 - Good programming practices;
 - Localization using `.resx` resources and user settings.
+
+## Language Support (v1.01)
+
+The application offers a bilingual user interface:
+
+- **English** (default)
+- **Portuguese (Portugal)** (`pt-PT`)
+
+Users can switch languages using the language selector without restarting the application. The selected language is saved in user settings and restored when the application is opened again.
+
+Interface translations use Windows Forms resource files (`.resx`), keeping localized text separate from the conversion algorithms.
 
 ## Technologies
 
