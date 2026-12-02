@@ -327,7 +327,6 @@
             Controls.Add(lbl_Language);
             Name = "Form1";
             Load += Form1_Load;
-            Shown += Form1_Shown;
             ResumeLayout(false);
             PerformLayout();
         }

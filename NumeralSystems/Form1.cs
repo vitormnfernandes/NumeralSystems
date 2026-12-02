@@ -1,7 +1,7 @@
-using System.Diagnostics.Eventing.Reader;
+//using System.Diagnostics.Eventing.Reader;
+using System.ComponentModel;
 // pt-PT
 using System.Globalization;
-using System.ComponentModel;
 using System.Threading;
 
 namespace NumeralSystems {
@@ -18,9 +18,6 @@ namespace NumeralSystems {
         private void Form1_Load(object sender, EventArgs e) {
             SetTabOrder();
             txt_Decimal.Focus();
-        }
-        private void Form1_Shown(object sender, EventArgs e) {
-
         }
 
         // Issue 1 — Invalid input handling
@@ -145,11 +142,12 @@ namespace NumeralSystems {
 
             List<int> bits = NumeralSystems.ConvertDec2Bin(d);
 
-            string s = "";
+            /*string s = "";
             foreach (int b in bits) {
                 s += b.ToString(); // s = s + b.ToString()
             }
-            lbl_Dec2Bin_result.Text = s;
+            lbl_Dec2Bin_result.Text = s;*/
+            lbl_Dec2Bin_result.Text = string.Concat(bits);
         }
 
         private void btn_Dec2Bin2_check_Click(object sender, EventArgs e) {
@@ -209,11 +207,12 @@ namespace NumeralSystems {
 
             List<int> octs = NumeralSystems.ConvertDec2Oct(d);
 
-            string s = "";
+            /*string s = "";
             foreach (int o in octs) {
                 s += o.ToString(); // s = s + o.ToString()
             }
-            lbl_Dec2Oct_result.Text = s;
+            lbl_Dec2Oct_result.Text = s;*/
+            lbl_Dec2Oct_result.Text = string.Concat(bits);
         }
 
         private void btn_Dec2Oct_check_Click(object sender, EventArgs e) {
@@ -264,6 +263,16 @@ namespace NumeralSystems {
         }
 
         // Dec2Hex, Hex2Dec
+
+        // Issue 5 — Code Cleanup and Readability
+        // 3. Replace repeated string concatenation
+        private static string FormatHexDigits(List<int> digits) {
+            return string.Concat(digits.Select(
+                d => d < 10
+                    ? d.ToString()
+                    : ((char)('A' + d - 10)).ToString()));
+        }
+
         private void btn_ConvertDec2Hex_Click(object sender, EventArgs e) {
             //int d = Convert.ToInt32(txt_Decimal3.Text);
             lbl_Dec2Hex_result.Text = "";
@@ -273,7 +282,7 @@ namespace NumeralSystems {
 
             List<int> hexs = NumeralSystems.ConvertDec2Hex(d);
 
-            string s = "";
+            /*string s = "";
             foreach (int h in hexs) {
                 if (h < 10) {
                     s += h.ToString(); // s = s + o.ToString()
@@ -281,7 +290,8 @@ namespace NumeralSystems {
                     s += (char)((h - 10) + 'A');
                 }
             }
-            lbl_Dec2Hex_result.Text = s;
+            lbl_Dec2Hex_result.Text = s;*/
+            lbl_Dec2Hex_result.Text = FormatHexDigits(hexs);
         }
         private void btn_Dec2Hex_check_Click(object sender, EventArgs e) {
             if (lbl_Dec2Hex_result.Text == "") return;
@@ -330,7 +340,7 @@ namespace NumeralSystems {
 
             List<int> hexs = NumeralSystems.ConvertDec2Hex(d);
 
-            string s = "";
+            /*string s = "";
             foreach (int h in hexs) {
                 if (h < 10) {
                     s += h.ToString(); // s = s + o.ToString()
@@ -338,7 +348,8 @@ namespace NumeralSystems {
                     s += (char)((h - 10) + 'A');
                 }
             }
-            lbl_Hex2Dec_check.Text = s;
+            lbl_Hex2Dec_check.Text = s;*/
+            lbl_Hex2Dec_check.Text = FormatHexDigits(hexs);
         }
         
         // Localization: en/pt-PT
