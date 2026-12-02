@@ -63,7 +63,38 @@ namespace NumeralSystems {
 
             foreach (int o in octs) {
                 d += o * weight; // d = d + b * weight
-                weight *= 8; // weight = weight * 2
+                weight *= 8; // weight = weight * 8
+            }
+
+            return d;
+        }
+
+        // Dec2Hex, Hex2Dec
+        static public List<int> ConvertDec2Hex(int n) {
+            List<int> hexs = new List<int>();
+            // bug: if n was zero it would return an empty list!
+            if (n == 0) {
+                hexs.Add(0);
+                return hexs;
+            }
+            int D, q, r;
+            D = n;
+            while (D > 0) {
+                q = D / 16;
+                r = D % 16;
+                hexs.Add(r);
+                D = q;
+            }
+            hexs.Reverse();
+            return hexs;
+        }
+        static public int ConvertHex2Dec(List<int> hexs) {
+            int weight = 1;
+            int d = 0;
+
+            foreach (int h in hexs) {
+                d += h * weight; // d = d + b * weight
+                weight *= 16; // weight = weight * 16
             }
 
             return d;
