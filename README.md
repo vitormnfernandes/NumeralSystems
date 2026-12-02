@@ -4,7 +4,7 @@ A simple educational C# Windows Forms application for converting between numeral
 
 The user interface is available in **English** and **Portuguese (Portugal)**.
 
-![NumeralSystems conversion window](images/numeralsystems.png)
+![NumeralSystems conversion window](images/numeralsystems_v1.1.png)
 
 ## Features
 
