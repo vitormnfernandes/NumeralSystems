@@ -10,16 +10,19 @@ $ErrorActionPreference = "Stop"
 $Version = "1.1.0"
 $Runtime = "win-x64"
 
+# Paths
 $Project = Join-Path $PSScriptRoot "NumeralSystems\NumeralSystems.csproj"
 $PublishDir = Join-Path $PSScriptRoot "publish\v$Version\$Runtime"
-$ZipFile = Join-Path $PSScriptRoot "publish\NumeralSystems-v$Version-$Runtime.zip"
+$ReleaseDir = Join-Path $PSScriptRoot "releases\v$Version"
+$ZipFile = Join-Path $ReleaseDir "NumeralSystems-v$Version-$Runtime.zip"
 
 Write-Host ""
 Write-Host "NumeralSystems - Release Publishing"
 Write-Host "========================================"
 
-# Ensure the output directory exists
+# Create required directories
 New-Item -ItemType Directory -Force -Path $PublishDir | Out-Null
+New-Item -ItemType Directory -Force -Path $ReleaseDir | Out-Null
 
 # Publish the application
 dotnet publish $Project `
@@ -44,9 +47,10 @@ if (Test-Path $ZipFile) {
 
 # Create distribution archive
 Compress-Archive -Path "$PublishDir\*" `
-    -DestinationPath $ZipFile
+    -DestinationPath $ZipFile `
+    -CompressionLevel Optimal
 
 Write-Host ""
 Write-Host "Publication completed successfully."
-Write-Host "Output directory: $PublishDir"
-Write-Host "Distribution ZIP: $ZipFile"
+Write-Host "Executable: $PublishDir"
+Write-Host "Release ZIP: $ZipFile"
