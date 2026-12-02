@@ -27,6 +27,7 @@
         ///  the contents of this method with the code editor.
         /// </summary>
         private void InitializeComponent() {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             lbl_Title = new Label();
             lbl_Dec2Bin = new Label();
             txt_Decimal = new TextBox();
@@ -61,344 +62,234 @@
             txt_Decimal3 = new TextBox();
             lbl_Dec2Oct = new Label();
             lbl_Dec2Hex = new Label();
+            cmb_Language = new ComboBox();
+            lbl_Language = new Label();
             SuspendLayout();
             // 
             // lbl_Title
             // 
-            lbl_Title.AutoSize = true;
-            lbl_Title.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            lbl_Title.Location = new Point(12, 9);
+            resources.ApplyResources(lbl_Title, "lbl_Title");
             lbl_Title.Name = "lbl_Title";
-            lbl_Title.Size = new Size(448, 21);
-            lbl_Title.TabIndex = 0;
-            lbl_Title.Text = "NumeralSystems (Conversion Between Numeral Systems)";
             // 
             // lbl_Dec2Bin
             // 
-            lbl_Dec2Bin.AutoSize = true;
-            lbl_Dec2Bin.Location = new Point(12, 59);
+            resources.ApplyResources(lbl_Dec2Bin, "lbl_Dec2Bin");
             lbl_Dec2Bin.Name = "lbl_Dec2Bin";
-            lbl_Dec2Bin.Size = new Size(162, 15);
-            lbl_Dec2Bin.TabIndex = 1;
-            lbl_Dec2Bin.Text = "Decimal ↔ Binary Conversion";
             // 
             // txt_Decimal
             // 
-            txt_Decimal.Font = new Font("Segoe UI", 9F);
-            txt_Decimal.Location = new Point(12, 77);
+            resources.ApplyResources(txt_Decimal, "txt_Decimal");
             txt_Decimal.Name = "txt_Decimal";
-            txt_Decimal.Size = new Size(100, 23);
-            txt_Decimal.TabIndex = 2;
-            txt_Decimal.TextAlign = HorizontalAlignment.Right;
             // 
             // btn_ConvertDec2Bin
             // 
-            btn_ConvertDec2Bin.Location = new Point(118, 77);
+            resources.ApplyResources(btn_ConvertDec2Bin, "btn_ConvertDec2Bin");
             btn_ConvertDec2Bin.Name = "btn_ConvertDec2Bin";
-            btn_ConvertDec2Bin.Size = new Size(92, 23);
-            btn_ConvertDec2Bin.TabIndex = 3;
-            btn_ConvertDec2Bin.Text = "Dec -> Bin";
             btn_ConvertDec2Bin.UseVisualStyleBackColor = true;
             btn_ConvertDec2Bin.Click += btn_ConvertDec2Bin_Click;
             // 
             // lbl_Dec2Bin_result
             // 
             lbl_Dec2Bin_result.BorderStyle = BorderStyle.FixedSingle;
-            lbl_Dec2Bin_result.Font = new Font("Courier New", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lbl_Dec2Bin_result.Location = new Point(216, 77);
+            resources.ApplyResources(lbl_Dec2Bin_result, "lbl_Dec2Bin_result");
             lbl_Dec2Bin_result.Name = "lbl_Dec2Bin_result";
-            lbl_Dec2Bin_result.Size = new Size(100, 23);
-            lbl_Dec2Bin_result.TabIndex = 4;
-            lbl_Dec2Bin_result.TextAlign = ContentAlignment.MiddleRight;
             // 
             // btn_ConvertBin2Dec
             // 
-            btn_ConvertBin2Dec.Location = new Point(118, 106);
+            resources.ApplyResources(btn_ConvertBin2Dec, "btn_ConvertBin2Dec");
             btn_ConvertBin2Dec.Name = "btn_ConvertBin2Dec";
-            btn_ConvertBin2Dec.Size = new Size(92, 23);
-            btn_ConvertBin2Dec.TabIndex = 8;
-            btn_ConvertBin2Dec.Text = "Bin -> Dec";
             btn_ConvertBin2Dec.UseVisualStyleBackColor = true;
             btn_ConvertBin2Dec.Click += btn_ConvertBin2Dec_Click;
             // 
             // lbl_Dec2Bin_check
             // 
             lbl_Dec2Bin_check.BorderStyle = BorderStyle.FixedSingle;
-            lbl_Dec2Bin_check.Font = new Font("Segoe UI", 9F);
-            lbl_Dec2Bin_check.Location = new Point(392, 78);
+            resources.ApplyResources(lbl_Dec2Bin_check, "lbl_Dec2Bin_check");
             lbl_Dec2Bin_check.Name = "lbl_Dec2Bin_check";
-            lbl_Dec2Bin_check.Size = new Size(100, 23);
-            lbl_Dec2Bin_check.TabIndex = 6;
-            lbl_Dec2Bin_check.TextAlign = ContentAlignment.MiddleRight;
             // 
             // txt_Binario
             // 
-            txt_Binario.Font = new Font("Courier New", 9F);
-            txt_Binario.Location = new Point(12, 108);
+            resources.ApplyResources(txt_Binario, "txt_Binario");
             txt_Binario.Name = "txt_Binario";
-            txt_Binario.Size = new Size(100, 21);
-            txt_Binario.TabIndex = 7;
-            txt_Binario.TextAlign = HorizontalAlignment.Right;
             // 
             // lbl_Bin2Dec_result
             // 
             lbl_Bin2Dec_result.BorderStyle = BorderStyle.FixedSingle;
-            lbl_Bin2Dec_result.Font = new Font("Segoe UI", 9F);
-            lbl_Bin2Dec_result.Location = new Point(216, 106);
+            resources.ApplyResources(lbl_Bin2Dec_result, "lbl_Bin2Dec_result");
             lbl_Bin2Dec_result.Name = "lbl_Bin2Dec_result";
-            lbl_Bin2Dec_result.Size = new Size(100, 23);
-            lbl_Bin2Dec_result.TabIndex = 9;
-            lbl_Bin2Dec_result.TextAlign = ContentAlignment.MiddleRight;
             // 
             // btn_Bin2Dec_check
             // 
-            btn_Bin2Dec_check.Location = new Point(322, 106);
+            resources.ApplyResources(btn_Bin2Dec_check, "btn_Bin2Dec_check");
             btn_Bin2Dec_check.Name = "btn_Bin2Dec_check";
-            btn_Bin2Dec_check.Size = new Size(64, 23);
-            btn_Bin2Dec_check.TabIndex = 10;
-            btn_Bin2Dec_check.Text = "Check";
             btn_Bin2Dec_check.UseVisualStyleBackColor = true;
             btn_Bin2Dec_check.Click += btn_Bin2Dec_check_Click;
             // 
             // lbl_Bin2Dec_check
             // 
             lbl_Bin2Dec_check.BorderStyle = BorderStyle.FixedSingle;
-            lbl_Bin2Dec_check.Font = new Font("Segoe UI", 9F);
-            lbl_Bin2Dec_check.Location = new Point(392, 106);
+            resources.ApplyResources(lbl_Bin2Dec_check, "lbl_Bin2Dec_check");
             lbl_Bin2Dec_check.Name = "lbl_Bin2Dec_check";
-            lbl_Bin2Dec_check.Size = new Size(100, 23);
-            lbl_Bin2Dec_check.TabIndex = 11;
-            lbl_Bin2Dec_check.TextAlign = ContentAlignment.MiddleRight;
             // 
             // btn_Dec2Bin2_check
             // 
-            btn_Dec2Bin2_check.Location = new Point(322, 77);
+            resources.ApplyResources(btn_Dec2Bin2_check, "btn_Dec2Bin2_check");
             btn_Dec2Bin2_check.Name = "btn_Dec2Bin2_check";
-            btn_Dec2Bin2_check.Size = new Size(64, 23);
-            btn_Dec2Bin2_check.TabIndex = 12;
-            btn_Dec2Bin2_check.Text = "Check";
             btn_Dec2Bin2_check.UseVisualStyleBackColor = true;
             btn_Dec2Bin2_check.Click += btn_Dec2Bin2_check_Click;
             // 
             // btn_Dec2Oct_check
             // 
-            btn_Dec2Oct_check.Location = new Point(322, 178);
+            resources.ApplyResources(btn_Dec2Oct_check, "btn_Dec2Oct_check");
             btn_Dec2Oct_check.Name = "btn_Dec2Oct_check";
-            btn_Dec2Oct_check.Size = new Size(64, 23);
-            btn_Dec2Oct_check.TabIndex = 22;
-            btn_Dec2Oct_check.Text = "Check";
             btn_Dec2Oct_check.UseVisualStyleBackColor = true;
             btn_Dec2Oct_check.Click += btn_Dec2Oct_check_Click;
             // 
             // lbl_Oct2Dec_check
             // 
             lbl_Oct2Dec_check.BorderStyle = BorderStyle.FixedSingle;
-            lbl_Oct2Dec_check.Font = new Font("Segoe UI", 9F);
-            lbl_Oct2Dec_check.Location = new Point(392, 208);
+            resources.ApplyResources(lbl_Oct2Dec_check, "lbl_Oct2Dec_check");
             lbl_Oct2Dec_check.Name = "lbl_Oct2Dec_check";
-            lbl_Oct2Dec_check.Size = new Size(100, 23);
-            lbl_Oct2Dec_check.TabIndex = 21;
-            lbl_Oct2Dec_check.TextAlign = ContentAlignment.MiddleRight;
             // 
             // btn_Oct2Dec_check
             // 
-            btn_Oct2Dec_check.Location = new Point(322, 208);
+            resources.ApplyResources(btn_Oct2Dec_check, "btn_Oct2Dec_check");
             btn_Oct2Dec_check.Name = "btn_Oct2Dec_check";
-            btn_Oct2Dec_check.Size = new Size(64, 23);
-            btn_Oct2Dec_check.TabIndex = 20;
-            btn_Oct2Dec_check.Text = "Check";
             btn_Oct2Dec_check.UseVisualStyleBackColor = true;
             btn_Oct2Dec_check.Click += btn_Oct2Dec_check_Click;
             // 
             // lbl_Oct2Dec_result
             // 
             lbl_Oct2Dec_result.BorderStyle = BorderStyle.FixedSingle;
-            lbl_Oct2Dec_result.Font = new Font("Segoe UI", 9F);
-            lbl_Oct2Dec_result.Location = new Point(216, 208);
+            resources.ApplyResources(lbl_Oct2Dec_result, "lbl_Oct2Dec_result");
             lbl_Oct2Dec_result.Name = "lbl_Oct2Dec_result";
-            lbl_Oct2Dec_result.Size = new Size(100, 23);
-            lbl_Oct2Dec_result.TabIndex = 19;
-            lbl_Oct2Dec_result.TextAlign = ContentAlignment.MiddleRight;
             // 
             // txt_Octal
             // 
-            txt_Octal.Font = new Font("Courier New", 9F);
-            txt_Octal.Location = new Point(12, 210);
+            resources.ApplyResources(txt_Octal, "txt_Octal");
             txt_Octal.Name = "txt_Octal";
-            txt_Octal.Size = new Size(100, 21);
-            txt_Octal.TabIndex = 17;
-            txt_Octal.TextAlign = HorizontalAlignment.Right;
             // 
             // lbl_Dec2Oct_check
             // 
             lbl_Dec2Oct_check.BorderStyle = BorderStyle.FixedSingle;
-            lbl_Dec2Oct_check.Font = new Font("Segoe UI", 9F);
-            lbl_Dec2Oct_check.Location = new Point(392, 179);
+            resources.ApplyResources(lbl_Dec2Oct_check, "lbl_Dec2Oct_check");
             lbl_Dec2Oct_check.Name = "lbl_Dec2Oct_check";
-            lbl_Dec2Oct_check.Size = new Size(100, 23);
-            lbl_Dec2Oct_check.TabIndex = 16;
-            lbl_Dec2Oct_check.TextAlign = ContentAlignment.MiddleRight;
             // 
             // btn_ConvertOct2Dec
             // 
-            btn_ConvertOct2Dec.Location = new Point(118, 208);
+            resources.ApplyResources(btn_ConvertOct2Dec, "btn_ConvertOct2Dec");
             btn_ConvertOct2Dec.Name = "btn_ConvertOct2Dec";
-            btn_ConvertOct2Dec.Size = new Size(92, 23);
-            btn_ConvertOct2Dec.TabIndex = 18;
-            btn_ConvertOct2Dec.Text = "Oct -> Dec";
             btn_ConvertOct2Dec.UseVisualStyleBackColor = true;
             btn_ConvertOct2Dec.Click += btn_ConvertOct2Dec_Click;
             // 
             // lbl_Dec2Oct_result
             // 
             lbl_Dec2Oct_result.BorderStyle = BorderStyle.FixedSingle;
-            lbl_Dec2Oct_result.Font = new Font("Courier New", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lbl_Dec2Oct_result.Location = new Point(216, 179);
+            resources.ApplyResources(lbl_Dec2Oct_result, "lbl_Dec2Oct_result");
             lbl_Dec2Oct_result.Name = "lbl_Dec2Oct_result";
-            lbl_Dec2Oct_result.Size = new Size(100, 23);
-            lbl_Dec2Oct_result.TabIndex = 15;
-            lbl_Dec2Oct_result.TextAlign = ContentAlignment.MiddleRight;
             // 
             // btn_ConvertDec2Oct
             // 
-            btn_ConvertDec2Oct.Location = new Point(118, 179);
+            resources.ApplyResources(btn_ConvertDec2Oct, "btn_ConvertDec2Oct");
             btn_ConvertDec2Oct.Name = "btn_ConvertDec2Oct";
-            btn_ConvertDec2Oct.Size = new Size(92, 23);
-            btn_ConvertDec2Oct.TabIndex = 14;
-            btn_ConvertDec2Oct.Text = "Dec -> Oct";
             btn_ConvertDec2Oct.UseVisualStyleBackColor = true;
             btn_ConvertDec2Oct.Click += btn_ConvertDec2Oct_Click;
             // 
             // txt_Decimal2
             // 
-            txt_Decimal2.Font = new Font("Segoe UI", 9F);
-            txt_Decimal2.Location = new Point(12, 179);
+            resources.ApplyResources(txt_Decimal2, "txt_Decimal2");
             txt_Decimal2.Name = "txt_Decimal2";
-            txt_Decimal2.Size = new Size(100, 23);
-            txt_Decimal2.TabIndex = 13;
-            txt_Decimal2.TextAlign = HorizontalAlignment.Right;
             // 
             // btn_Dec2Hex_check
             // 
-            btn_Dec2Hex_check.Location = new Point(322, 280);
+            resources.ApplyResources(btn_Dec2Hex_check, "btn_Dec2Hex_check");
             btn_Dec2Hex_check.Name = "btn_Dec2Hex_check";
-            btn_Dec2Hex_check.Size = new Size(64, 23);
-            btn_Dec2Hex_check.TabIndex = 32;
-            btn_Dec2Hex_check.Text = "Check";
             btn_Dec2Hex_check.UseVisualStyleBackColor = true;
             btn_Dec2Hex_check.Click += btn_Dec2Hex_check_Click;
             // 
             // lbl_Hex2Dec_check
             // 
             lbl_Hex2Dec_check.BorderStyle = BorderStyle.FixedSingle;
-            lbl_Hex2Dec_check.Font = new Font("Segoe UI", 9F);
-            lbl_Hex2Dec_check.Location = new Point(392, 310);
+            resources.ApplyResources(lbl_Hex2Dec_check, "lbl_Hex2Dec_check");
             lbl_Hex2Dec_check.Name = "lbl_Hex2Dec_check";
-            lbl_Hex2Dec_check.Size = new Size(100, 23);
-            lbl_Hex2Dec_check.TabIndex = 31;
-            lbl_Hex2Dec_check.TextAlign = ContentAlignment.MiddleRight;
             // 
             // btn_Hex2Dec_check
             // 
-            btn_Hex2Dec_check.Location = new Point(322, 310);
+            resources.ApplyResources(btn_Hex2Dec_check, "btn_Hex2Dec_check");
             btn_Hex2Dec_check.Name = "btn_Hex2Dec_check";
-            btn_Hex2Dec_check.Size = new Size(64, 23);
-            btn_Hex2Dec_check.TabIndex = 30;
-            btn_Hex2Dec_check.Text = "Check";
             btn_Hex2Dec_check.UseVisualStyleBackColor = true;
             btn_Hex2Dec_check.Click += btn_Hex2Dec_check_Click;
             // 
             // lbl_Hex2Dec_result
             // 
             lbl_Hex2Dec_result.BorderStyle = BorderStyle.FixedSingle;
-            lbl_Hex2Dec_result.Font = new Font("Segoe UI", 9F);
-            lbl_Hex2Dec_result.Location = new Point(216, 310);
+            resources.ApplyResources(lbl_Hex2Dec_result, "lbl_Hex2Dec_result");
             lbl_Hex2Dec_result.Name = "lbl_Hex2Dec_result";
-            lbl_Hex2Dec_result.Size = new Size(100, 23);
-            lbl_Hex2Dec_result.TabIndex = 29;
-            lbl_Hex2Dec_result.TextAlign = ContentAlignment.MiddleRight;
             // 
             // txt_Hexadecimal
             // 
-            txt_Hexadecimal.Font = new Font("Courier New", 9F);
-            txt_Hexadecimal.Location = new Point(12, 312);
+            resources.ApplyResources(txt_Hexadecimal, "txt_Hexadecimal");
             txt_Hexadecimal.Name = "txt_Hexadecimal";
-            txt_Hexadecimal.Size = new Size(100, 21);
-            txt_Hexadecimal.TabIndex = 27;
-            txt_Hexadecimal.TextAlign = HorizontalAlignment.Right;
             // 
             // lbl_Dec2Hex_check
             // 
             lbl_Dec2Hex_check.BorderStyle = BorderStyle.FixedSingle;
-            lbl_Dec2Hex_check.Font = new Font("Segoe UI", 9F);
-            lbl_Dec2Hex_check.Location = new Point(392, 281);
+            resources.ApplyResources(lbl_Dec2Hex_check, "lbl_Dec2Hex_check");
             lbl_Dec2Hex_check.Name = "lbl_Dec2Hex_check";
-            lbl_Dec2Hex_check.Size = new Size(100, 23);
-            lbl_Dec2Hex_check.TabIndex = 26;
-            lbl_Dec2Hex_check.TextAlign = ContentAlignment.MiddleRight;
             // 
             // btn_ConvertHex2Dec
             // 
-            btn_ConvertHex2Dec.Location = new Point(118, 310);
+            resources.ApplyResources(btn_ConvertHex2Dec, "btn_ConvertHex2Dec");
             btn_ConvertHex2Dec.Name = "btn_ConvertHex2Dec";
-            btn_ConvertHex2Dec.Size = new Size(92, 23);
-            btn_ConvertHex2Dec.TabIndex = 28;
-            btn_ConvertHex2Dec.Text = "Hex -> Dec";
             btn_ConvertHex2Dec.UseVisualStyleBackColor = true;
             btn_ConvertHex2Dec.Click += btn_ConvertHex2Dec_Click;
             // 
             // lbl_Dec2Hex_result
             // 
             lbl_Dec2Hex_result.BorderStyle = BorderStyle.FixedSingle;
-            lbl_Dec2Hex_result.Font = new Font("Courier New", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lbl_Dec2Hex_result.Location = new Point(216, 281);
+            resources.ApplyResources(lbl_Dec2Hex_result, "lbl_Dec2Hex_result");
             lbl_Dec2Hex_result.Name = "lbl_Dec2Hex_result";
-            lbl_Dec2Hex_result.Size = new Size(100, 23);
-            lbl_Dec2Hex_result.TabIndex = 25;
-            lbl_Dec2Hex_result.TextAlign = ContentAlignment.MiddleRight;
             // 
             // btn_ConvertDec2Hex
             // 
-            btn_ConvertDec2Hex.Location = new Point(118, 281);
+            resources.ApplyResources(btn_ConvertDec2Hex, "btn_ConvertDec2Hex");
             btn_ConvertDec2Hex.Name = "btn_ConvertDec2Hex";
-            btn_ConvertDec2Hex.Size = new Size(92, 23);
-            btn_ConvertDec2Hex.TabIndex = 24;
-            btn_ConvertDec2Hex.Text = "Dec -> Hex";
             btn_ConvertDec2Hex.UseVisualStyleBackColor = true;
             btn_ConvertDec2Hex.Click += btn_ConvertDec2Hex_Click;
             // 
             // txt_Decimal3
             // 
-            txt_Decimal3.Font = new Font("Segoe UI", 9F);
-            txt_Decimal3.Location = new Point(12, 281);
+            resources.ApplyResources(txt_Decimal3, "txt_Decimal3");
             txt_Decimal3.Name = "txt_Decimal3";
-            txt_Decimal3.Size = new Size(100, 23);
-            txt_Decimal3.TabIndex = 23;
-            txt_Decimal3.TextAlign = HorizontalAlignment.Right;
             // 
             // lbl_Dec2Oct
             // 
-            lbl_Dec2Oct.AutoSize = true;
-            lbl_Dec2Oct.Location = new Point(12, 161);
+            resources.ApplyResources(lbl_Dec2Oct, "lbl_Dec2Oct");
             lbl_Dec2Oct.Name = "lbl_Dec2Oct";
-            lbl_Dec2Oct.Size = new Size(157, 15);
-            lbl_Dec2Oct.TabIndex = 33;
-            lbl_Dec2Oct.Text = "Decimal ↔ Octal Conversion";
             // 
             // lbl_Dec2Hex
             // 
-            lbl_Dec2Hex.AutoSize = true;
-            lbl_Dec2Hex.Location = new Point(12, 263);
+            resources.ApplyResources(lbl_Dec2Hex, "lbl_Dec2Hex");
             lbl_Dec2Hex.Name = "lbl_Dec2Hex";
-            lbl_Dec2Hex.Size = new Size(198, 15);
-            lbl_Dec2Hex.TabIndex = 35;
-            lbl_Dec2Hex.Text = "Decimal ↔ Hexadecimal Conversion";
+            // 
+            // cmb_Language
+            // 
+            cmb_Language.FormattingEnabled = true;
+            cmb_Language.Items.AddRange(new object[] { resources.GetString("cmb_Language.Items"), resources.GetString("cmb_Language.Items1") });
+            resources.ApplyResources(cmb_Language, "cmb_Language");
+            cmb_Language.Name = "cmb_Language";
+            cmb_Language.SelectedIndexChanged += cmb_Language_SelectedIndexChanged;
+            // 
+            // lbl_Language
+            // 
+            resources.ApplyResources(lbl_Language, "lbl_Language");
+            lbl_Language.Name = "lbl_Language";
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            resources.ApplyResources(this, "$this");
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(509, 349);
+            Controls.Add(cmb_Language);
             Controls.Add(lbl_Dec2Hex);
             Controls.Add(lbl_Dec2Oct);
             Controls.Add(btn_Dec2Hex_check);
@@ -433,9 +324,10 @@
             Controls.Add(txt_Decimal);
             Controls.Add(lbl_Dec2Bin);
             Controls.Add(lbl_Title);
+            Controls.Add(lbl_Language);
             Name = "Form1";
-            Text = "NumeralSystems";
             Load += Form1_Load;
+            Shown += Form1_Shown;
             ResumeLayout(false);
             PerformLayout();
         }
@@ -476,5 +368,7 @@
         private TextBox txt_Decimal3;
         private Label lbl_Dec2Oct;
         private Label lbl_Dec2Hex;
+        private ComboBox cmb_Language;
+        private Label lbl_Language;
     }
 }

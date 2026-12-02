@@ -1,12 +1,25 @@
 using System.Diagnostics.Eventing.Reader;
+// pt-PT
+using System.Globalization;
+using System.ComponentModel;
+using System.Threading;
 
-namespace NumeralSystems
-{
+namespace NumeralSystems {
     public partial class Form1 : Form {
         public Form1() {
             InitializeComponent();
+
+            string language = Properties.Settings.Default.Language;
+            Thread.CurrentThread.CurrentUICulture =
+                new CultureInfo(language);
+            cmb_Language.SelectedIndex =
+                language == "pt-PT" ? 1 : 0;
         }
         private void Form1_Load(object sender, EventArgs e) {
+            SetTabOrder();
+            txt_Decimal.Focus();
+        }
+        private void Form1_Shown(object sender, EventArgs e) {
 
         }
 
@@ -182,5 +195,69 @@ namespace NumeralSystems
             }
             lbl_Hex2Dec_check.Text = s;
         }
+        // pt-PT
+        private void ChangeLanguage(string language) {
+            CultureInfo culture = new CultureInfo(language);
+
+            Thread.CurrentThread.CurrentUICulture = culture;
+            Thread.CurrentThread.CurrentCulture = culture;
+
+            ComponentResourceManager resources =
+                new ComponentResourceManager(typeof(Form1));
+
+            ApplyResources(this, resources, culture);
+        }
+        private void ApplyResources(Control control,
+                ComponentResourceManager resources,
+                CultureInfo culture) {
+            resources.ApplyResources(control, control.Name, culture);
+
+            foreach (Control child in control.Controls)
+                ApplyResources(child, resources, culture);
+        }
+        private void cmb_Language_SelectedIndexChanged(object sender, EventArgs e) {
+            txt_Decimal.Focus(); 
+            
+            string language = cmb_Language.SelectedIndex == 0
+                ? "en"
+                : "pt-PT";
+            if (Properties.Settings.Default.Language == language)
+                return;
+
+            ChangeLanguage(language);
+            Properties.Settings.Default.Language = language;
+            Properties.Settings.Default.Save();
+        }
+        // tab order for all objects
+        void SetTabOrder() {
+            System.Diagnostics.Debug.WriteLine("SetTabOrder executed!");
+
+            txt_Decimal.TabIndex = 101;
+            btn_ConvertDec2Bin.TabIndex = 102;
+            btn_Dec2Bin2_check.TabIndex = 103;
+
+            txt_Binario.TabIndex = 201;
+            btn_ConvertBin2Dec.TabIndex = 202;
+            btn_Bin2Dec_check.TabIndex = 203;
+
+            txt_Decimal2.TabIndex = 301;
+            btn_ConvertDec2Oct.TabIndex = 302;
+            btn_Dec2Oct_check.TabIndex = 303;
+
+            txt_Octal.TabIndex = 401;
+            btn_ConvertOct2Dec.TabIndex = 402;
+            btn_Oct2Dec_check.TabIndex = 403;
+
+            txt_Decimal3.TabIndex = 501;
+            btn_ConvertDec2Hex.TabIndex = 502;
+            btn_Dec2Hex_check.TabIndex = 503;
+
+            txt_Hexadecimal.TabIndex = 601;
+            btn_ConvertHex2Dec.TabIndex = 602;
+            btn_Hex2Dec_check.TabIndex = 603;
+
+            cmb_Language.TabIndex = 701;
+        }
+
     }
 }

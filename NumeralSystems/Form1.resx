@@ -117,4 +117,967 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lbl_Title.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="lbl_Title.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 12pt, style=Bold</value>
+  </data>
+  <data name="lbl_Title.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 9</value>
+  </data>
+  <data name="lbl_Title.Size" type="System.Drawing.Size, System.Drawing">
+    <value>452, 21</value>
+  </data>
+  <data name="lbl_Title.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lbl_Title.Text" xml:space="preserve">
+    <value>Numeral Systems (Conversion Between Numeral Systems)</value>
+  </data>
+  <data name="&gt;&gt;lbl_Title.Name" xml:space="preserve">
+    <value>lbl_Title</value>
+  </data>
+  <data name="&gt;&gt;lbl_Title.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbl_Title.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lbl_Title.ZOrder" xml:space="preserve">
+    <value>34</value>
+  </data>
+  <data name="lbl_Dec2Bin.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lbl_Dec2Bin.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 59</value>
+  </data>
+  <data name="lbl_Dec2Bin.Size" type="System.Drawing.Size, System.Drawing">
+    <value>162, 15</value>
+  </data>
+  <data name="lbl_Dec2Bin.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="lbl_Dec2Bin.Text" xml:space="preserve">
+    <value>Decimal ↔ Binary Conversion</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Bin.Name" xml:space="preserve">
+    <value>lbl_Dec2Bin</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Bin.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Bin.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Bin.ZOrder" xml:space="preserve">
+    <value>33</value>
+  </data>
+  <data name="txt_Decimal.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="txt_Decimal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 77</value>
+  </data>
+  <data name="txt_Decimal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="txt_Decimal.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="txt_Decimal.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="&gt;&gt;txt_Decimal.Name" xml:space="preserve">
+    <value>txt_Decimal</value>
+  </data>
+  <data name="&gt;&gt;txt_Decimal.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txt_Decimal.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txt_Decimal.ZOrder" xml:space="preserve">
+    <value>32</value>
+  </data>
+  <data name="btn_ConvertDec2Bin.Location" type="System.Drawing.Point, System.Drawing">
+    <value>118, 77</value>
+  </data>
+  <data name="btn_ConvertDec2Bin.Size" type="System.Drawing.Size, System.Drawing">
+    <value>92, 23</value>
+  </data>
+  <data name="btn_ConvertDec2Bin.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="btn_ConvertDec2Bin.Text" xml:space="preserve">
+    <value>Dec -&gt; Bin</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertDec2Bin.Name" xml:space="preserve">
+    <value>btn_ConvertDec2Bin</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertDec2Bin.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertDec2Bin.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertDec2Bin.ZOrder" xml:space="preserve">
+    <value>31</value>
+  </data>
+  <data name="lbl_Dec2Bin_result.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Courier New, 9pt</value>
+  </data>
+  <data name="lbl_Dec2Bin_result.Location" type="System.Drawing.Point, System.Drawing">
+    <value>216, 77</value>
+  </data>
+  <data name="lbl_Dec2Bin_result.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="lbl_Dec2Bin_result.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="lbl_Dec2Bin_result.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Bin_result.Name" xml:space="preserve">
+    <value>lbl_Dec2Bin_result</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Bin_result.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Bin_result.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Bin_result.ZOrder" xml:space="preserve">
+    <value>30</value>
+  </data>
+  <data name="btn_ConvertBin2Dec.Location" type="System.Drawing.Point, System.Drawing">
+    <value>118, 106</value>
+  </data>
+  <data name="btn_ConvertBin2Dec.Size" type="System.Drawing.Size, System.Drawing">
+    <value>92, 23</value>
+  </data>
+  <data name="btn_ConvertBin2Dec.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btn_ConvertBin2Dec.Text" xml:space="preserve">
+    <value>Bin -&gt; Dec</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertBin2Dec.Name" xml:space="preserve">
+    <value>btn_ConvertBin2Dec</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertBin2Dec.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertBin2Dec.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertBin2Dec.ZOrder" xml:space="preserve">
+    <value>29</value>
+  </data>
+  <data name="lbl_Dec2Bin_check.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="lbl_Dec2Bin_check.Location" type="System.Drawing.Point, System.Drawing">
+    <value>392, 78</value>
+  </data>
+  <data name="lbl_Dec2Bin_check.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="lbl_Dec2Bin_check.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="lbl_Dec2Bin_check.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Bin_check.Name" xml:space="preserve">
+    <value>lbl_Dec2Bin_check</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Bin_check.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Bin_check.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Bin_check.ZOrder" xml:space="preserve">
+    <value>28</value>
+  </data>
+  <data name="txt_Binario.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Courier New, 9pt</value>
+  </data>
+  <data name="txt_Binario.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 108</value>
+  </data>
+  <data name="txt_Binario.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 21</value>
+  </data>
+  <data name="txt_Binario.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="txt_Binario.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="&gt;&gt;txt_Binario.Name" xml:space="preserve">
+    <value>txt_Binario</value>
+  </data>
+  <data name="&gt;&gt;txt_Binario.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txt_Binario.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txt_Binario.ZOrder" xml:space="preserve">
+    <value>27</value>
+  </data>
+  <data name="lbl_Bin2Dec_result.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="lbl_Bin2Dec_result.Location" type="System.Drawing.Point, System.Drawing">
+    <value>216, 106</value>
+  </data>
+  <data name="lbl_Bin2Dec_result.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="lbl_Bin2Dec_result.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="lbl_Bin2Dec_result.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lbl_Bin2Dec_result.Name" xml:space="preserve">
+    <value>lbl_Bin2Dec_result</value>
+  </data>
+  <data name="&gt;&gt;lbl_Bin2Dec_result.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbl_Bin2Dec_result.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lbl_Bin2Dec_result.ZOrder" xml:space="preserve">
+    <value>26</value>
+  </data>
+  <data name="btn_Bin2Dec_check.Location" type="System.Drawing.Point, System.Drawing">
+    <value>322, 106</value>
+  </data>
+  <data name="btn_Bin2Dec_check.Size" type="System.Drawing.Size, System.Drawing">
+    <value>64, 23</value>
+  </data>
+  <data name="btn_Bin2Dec_check.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="btn_Bin2Dec_check.Text" xml:space="preserve">
+    <value>Check</value>
+  </data>
+  <data name="&gt;&gt;btn_Bin2Dec_check.Name" xml:space="preserve">
+    <value>btn_Bin2Dec_check</value>
+  </data>
+  <data name="&gt;&gt;btn_Bin2Dec_check.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btn_Bin2Dec_check.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btn_Bin2Dec_check.ZOrder" xml:space="preserve">
+    <value>25</value>
+  </data>
+  <data name="lbl_Bin2Dec_check.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="lbl_Bin2Dec_check.Location" type="System.Drawing.Point, System.Drawing">
+    <value>392, 106</value>
+  </data>
+  <data name="lbl_Bin2Dec_check.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="lbl_Bin2Dec_check.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="lbl_Bin2Dec_check.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lbl_Bin2Dec_check.Name" xml:space="preserve">
+    <value>lbl_Bin2Dec_check</value>
+  </data>
+  <data name="&gt;&gt;lbl_Bin2Dec_check.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbl_Bin2Dec_check.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lbl_Bin2Dec_check.ZOrder" xml:space="preserve">
+    <value>24</value>
+  </data>
+  <data name="btn_Dec2Bin2_check.Location" type="System.Drawing.Point, System.Drawing">
+    <value>322, 77</value>
+  </data>
+  <data name="btn_Dec2Bin2_check.Size" type="System.Drawing.Size, System.Drawing">
+    <value>64, 23</value>
+  </data>
+  <data name="btn_Dec2Bin2_check.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="btn_Dec2Bin2_check.Text" xml:space="preserve">
+    <value>Check</value>
+  </data>
+  <data name="&gt;&gt;btn_Dec2Bin2_check.Name" xml:space="preserve">
+    <value>btn_Dec2Bin2_check</value>
+  </data>
+  <data name="&gt;&gt;btn_Dec2Bin2_check.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btn_Dec2Bin2_check.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btn_Dec2Bin2_check.ZOrder" xml:space="preserve">
+    <value>23</value>
+  </data>
+  <data name="btn_Dec2Oct_check.Location" type="System.Drawing.Point, System.Drawing">
+    <value>322, 178</value>
+  </data>
+  <data name="btn_Dec2Oct_check.Size" type="System.Drawing.Size, System.Drawing">
+    <value>64, 23</value>
+  </data>
+  <data name="btn_Dec2Oct_check.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="btn_Dec2Oct_check.Text" xml:space="preserve">
+    <value>Check</value>
+  </data>
+  <data name="&gt;&gt;btn_Dec2Oct_check.Name" xml:space="preserve">
+    <value>btn_Dec2Oct_check</value>
+  </data>
+  <data name="&gt;&gt;btn_Dec2Oct_check.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btn_Dec2Oct_check.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btn_Dec2Oct_check.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="lbl_Oct2Dec_check.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="lbl_Oct2Dec_check.Location" type="System.Drawing.Point, System.Drawing">
+    <value>392, 208</value>
+  </data>
+  <data name="lbl_Oct2Dec_check.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="lbl_Oct2Dec_check.TabIndex" type="System.Int32, mscorlib">
+    <value>21</value>
+  </data>
+  <data name="lbl_Oct2Dec_check.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lbl_Oct2Dec_check.Name" xml:space="preserve">
+    <value>lbl_Oct2Dec_check</value>
+  </data>
+  <data name="&gt;&gt;lbl_Oct2Dec_check.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbl_Oct2Dec_check.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lbl_Oct2Dec_check.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="btn_Oct2Dec_check.Location" type="System.Drawing.Point, System.Drawing">
+    <value>322, 208</value>
+  </data>
+  <data name="btn_Oct2Dec_check.Size" type="System.Drawing.Size, System.Drawing">
+    <value>64, 23</value>
+  </data>
+  <data name="btn_Oct2Dec_check.TabIndex" type="System.Int32, mscorlib">
+    <value>18</value>
+  </data>
+  <data name="btn_Oct2Dec_check.Text" xml:space="preserve">
+    <value>Check</value>
+  </data>
+  <data name="&gt;&gt;btn_Oct2Dec_check.Name" xml:space="preserve">
+    <value>btn_Oct2Dec_check</value>
+  </data>
+  <data name="&gt;&gt;btn_Oct2Dec_check.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btn_Oct2Dec_check.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btn_Oct2Dec_check.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="lbl_Oct2Dec_result.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="lbl_Oct2Dec_result.Location" type="System.Drawing.Point, System.Drawing">
+    <value>216, 208</value>
+  </data>
+  <data name="lbl_Oct2Dec_result.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="lbl_Oct2Dec_result.TabIndex" type="System.Int32, mscorlib">
+    <value>19</value>
+  </data>
+  <data name="lbl_Oct2Dec_result.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lbl_Oct2Dec_result.Name" xml:space="preserve">
+    <value>lbl_Oct2Dec_result</value>
+  </data>
+  <data name="&gt;&gt;lbl_Oct2Dec_result.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbl_Oct2Dec_result.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lbl_Oct2Dec_result.ZOrder" xml:space="preserve">
+    <value>16</value>
+  </data>
+  <data name="txt_Octal.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Courier New, 9pt</value>
+  </data>
+  <data name="txt_Octal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 210</value>
+  </data>
+  <data name="txt_Octal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 21</value>
+  </data>
+  <data name="txt_Octal.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="txt_Octal.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="&gt;&gt;txt_Octal.Name" xml:space="preserve">
+    <value>txt_Octal</value>
+  </data>
+  <data name="&gt;&gt;txt_Octal.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txt_Octal.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txt_Octal.ZOrder" xml:space="preserve">
+    <value>17</value>
+  </data>
+  <data name="lbl_Dec2Oct_check.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="lbl_Dec2Oct_check.Location" type="System.Drawing.Point, System.Drawing">
+    <value>392, 179</value>
+  </data>
+  <data name="lbl_Dec2Oct_check.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="lbl_Dec2Oct_check.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="lbl_Dec2Oct_check.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Oct_check.Name" xml:space="preserve">
+    <value>lbl_Dec2Oct_check</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Oct_check.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Oct_check.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Oct_check.ZOrder" xml:space="preserve">
+    <value>18</value>
+  </data>
+  <data name="btn_ConvertOct2Dec.Location" type="System.Drawing.Point, System.Drawing">
+    <value>118, 208</value>
+  </data>
+  <data name="btn_ConvertOct2Dec.Size" type="System.Drawing.Size, System.Drawing">
+    <value>92, 23</value>
+  </data>
+  <data name="btn_ConvertOct2Dec.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="btn_ConvertOct2Dec.Text" xml:space="preserve">
+    <value>Oct -&gt; Dec</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertOct2Dec.Name" xml:space="preserve">
+    <value>btn_ConvertOct2Dec</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertOct2Dec.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertOct2Dec.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertOct2Dec.ZOrder" xml:space="preserve">
+    <value>19</value>
+  </data>
+  <data name="lbl_Dec2Oct_result.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Courier New, 9pt</value>
+  </data>
+  <data name="lbl_Dec2Oct_result.Location" type="System.Drawing.Point, System.Drawing">
+    <value>216, 179</value>
+  </data>
+  <data name="lbl_Dec2Oct_result.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="lbl_Dec2Oct_result.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="lbl_Dec2Oct_result.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Oct_result.Name" xml:space="preserve">
+    <value>lbl_Dec2Oct_result</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Oct_result.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Oct_result.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Oct_result.ZOrder" xml:space="preserve">
+    <value>20</value>
+  </data>
+  <data name="btn_ConvertDec2Oct.Location" type="System.Drawing.Point, System.Drawing">
+    <value>118, 179</value>
+  </data>
+  <data name="btn_ConvertDec2Oct.Size" type="System.Drawing.Size, System.Drawing">
+    <value>92, 23</value>
+  </data>
+  <data name="btn_ConvertDec2Oct.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="btn_ConvertDec2Oct.Text" xml:space="preserve">
+    <value>Dec -&gt; Oct</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertDec2Oct.Name" xml:space="preserve">
+    <value>btn_ConvertDec2Oct</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertDec2Oct.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertDec2Oct.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertDec2Oct.ZOrder" xml:space="preserve">
+    <value>21</value>
+  </data>
+  <data name="txt_Decimal2.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="txt_Decimal2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 179</value>
+  </data>
+  <data name="txt_Decimal2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="txt_Decimal2.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="txt_Decimal2.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="&gt;&gt;txt_Decimal2.Name" xml:space="preserve">
+    <value>txt_Decimal2</value>
+  </data>
+  <data name="&gt;&gt;txt_Decimal2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txt_Decimal2.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txt_Decimal2.ZOrder" xml:space="preserve">
+    <value>22</value>
+  </data>
+  <data name="btn_Dec2Hex_check.Location" type="System.Drawing.Point, System.Drawing">
+    <value>322, 280</value>
+  </data>
+  <data name="btn_Dec2Hex_check.Size" type="System.Drawing.Size, System.Drawing">
+    <value>64, 23</value>
+  </data>
+  <data name="btn_Dec2Hex_check.TabIndex" type="System.Int32, mscorlib">
+    <value>23</value>
+  </data>
+  <data name="btn_Dec2Hex_check.Text" xml:space="preserve">
+    <value>Check</value>
+  </data>
+  <data name="&gt;&gt;btn_Dec2Hex_check.Name" xml:space="preserve">
+    <value>btn_Dec2Hex_check</value>
+  </data>
+  <data name="&gt;&gt;btn_Dec2Hex_check.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btn_Dec2Hex_check.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btn_Dec2Hex_check.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="lbl_Hex2Dec_check.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="lbl_Hex2Dec_check.Location" type="System.Drawing.Point, System.Drawing">
+    <value>392, 310</value>
+  </data>
+  <data name="lbl_Hex2Dec_check.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="lbl_Hex2Dec_check.TabIndex" type="System.Int32, mscorlib">
+    <value>31</value>
+  </data>
+  <data name="lbl_Hex2Dec_check.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lbl_Hex2Dec_check.Name" xml:space="preserve">
+    <value>lbl_Hex2Dec_check</value>
+  </data>
+  <data name="&gt;&gt;lbl_Hex2Dec_check.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbl_Hex2Dec_check.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lbl_Hex2Dec_check.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="btn_Hex2Dec_check.Location" type="System.Drawing.Point, System.Drawing">
+    <value>322, 310</value>
+  </data>
+  <data name="btn_Hex2Dec_check.Size" type="System.Drawing.Size, System.Drawing">
+    <value>64, 23</value>
+  </data>
+  <data name="btn_Hex2Dec_check.TabIndex" type="System.Int32, mscorlib">
+    <value>28</value>
+  </data>
+  <data name="btn_Hex2Dec_check.Text" xml:space="preserve">
+    <value>Check</value>
+  </data>
+  <data name="&gt;&gt;btn_Hex2Dec_check.Name" xml:space="preserve">
+    <value>btn_Hex2Dec_check</value>
+  </data>
+  <data name="&gt;&gt;btn_Hex2Dec_check.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btn_Hex2Dec_check.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btn_Hex2Dec_check.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="lbl_Hex2Dec_result.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="lbl_Hex2Dec_result.Location" type="System.Drawing.Point, System.Drawing">
+    <value>216, 310</value>
+  </data>
+  <data name="lbl_Hex2Dec_result.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="lbl_Hex2Dec_result.TabIndex" type="System.Int32, mscorlib">
+    <value>29</value>
+  </data>
+  <data name="lbl_Hex2Dec_result.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lbl_Hex2Dec_result.Name" xml:space="preserve">
+    <value>lbl_Hex2Dec_result</value>
+  </data>
+  <data name="&gt;&gt;lbl_Hex2Dec_result.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbl_Hex2Dec_result.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lbl_Hex2Dec_result.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="txt_Hexadecimal.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Courier New, 9pt</value>
+  </data>
+  <data name="txt_Hexadecimal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 312</value>
+  </data>
+  <data name="txt_Hexadecimal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 21</value>
+  </data>
+  <data name="txt_Hexadecimal.TabIndex" type="System.Int32, mscorlib">
+    <value>25</value>
+  </data>
+  <data name="txt_Hexadecimal.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="&gt;&gt;txt_Hexadecimal.Name" xml:space="preserve">
+    <value>txt_Hexadecimal</value>
+  </data>
+  <data name="&gt;&gt;txt_Hexadecimal.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txt_Hexadecimal.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txt_Hexadecimal.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="lbl_Dec2Hex_check.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="lbl_Dec2Hex_check.Location" type="System.Drawing.Point, System.Drawing">
+    <value>392, 281</value>
+  </data>
+  <data name="lbl_Dec2Hex_check.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="lbl_Dec2Hex_check.TabIndex" type="System.Int32, mscorlib">
+    <value>26</value>
+  </data>
+  <data name="lbl_Dec2Hex_check.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Hex_check.Name" xml:space="preserve">
+    <value>lbl_Dec2Hex_check</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Hex_check.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Hex_check.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Hex_check.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="btn_ConvertHex2Dec.Location" type="System.Drawing.Point, System.Drawing">
+    <value>118, 310</value>
+  </data>
+  <data name="btn_ConvertHex2Dec.Size" type="System.Drawing.Size, System.Drawing">
+    <value>92, 23</value>
+  </data>
+  <data name="btn_ConvertHex2Dec.TabIndex" type="System.Int32, mscorlib">
+    <value>26</value>
+  </data>
+  <data name="btn_ConvertHex2Dec.Text" xml:space="preserve">
+    <value>Hex -&gt; Dec</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertHex2Dec.Name" xml:space="preserve">
+    <value>btn_ConvertHex2Dec</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertHex2Dec.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertHex2Dec.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertHex2Dec.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="lbl_Dec2Hex_result.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Courier New, 9pt</value>
+  </data>
+  <data name="lbl_Dec2Hex_result.Location" type="System.Drawing.Point, System.Drawing">
+    <value>216, 281</value>
+  </data>
+  <data name="lbl_Dec2Hex_result.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="lbl_Dec2Hex_result.TabIndex" type="System.Int32, mscorlib">
+    <value>25</value>
+  </data>
+  <data name="lbl_Dec2Hex_result.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Hex_result.Name" xml:space="preserve">
+    <value>lbl_Dec2Hex_result</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Hex_result.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Hex_result.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Hex_result.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="btn_ConvertDec2Hex.Location" type="System.Drawing.Point, System.Drawing">
+    <value>118, 281</value>
+  </data>
+  <data name="btn_ConvertDec2Hex.Size" type="System.Drawing.Size, System.Drawing">
+    <value>92, 23</value>
+  </data>
+  <data name="btn_ConvertDec2Hex.TabIndex" type="System.Int32, mscorlib">
+    <value>21</value>
+  </data>
+  <data name="btn_ConvertDec2Hex.Text" xml:space="preserve">
+    <value>Dec -&gt; Hex</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertDec2Hex.Name" xml:space="preserve">
+    <value>btn_ConvertDec2Hex</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertDec2Hex.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertDec2Hex.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btn_ConvertDec2Hex.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="txt_Decimal3.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="txt_Decimal3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 281</value>
+  </data>
+  <data name="txt_Decimal3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="txt_Decimal3.TabIndex" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="txt_Decimal3.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="&gt;&gt;txt_Decimal3.Name" xml:space="preserve">
+    <value>txt_Decimal3</value>
+  </data>
+  <data name="&gt;&gt;txt_Decimal3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txt_Decimal3.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txt_Decimal3.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="lbl_Dec2Oct.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lbl_Dec2Oct.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 161</value>
+  </data>
+  <data name="lbl_Dec2Oct.Size" type="System.Drawing.Size, System.Drawing">
+    <value>157, 15</value>
+  </data>
+  <data name="lbl_Dec2Oct.TabIndex" type="System.Int32, mscorlib">
+    <value>33</value>
+  </data>
+  <data name="lbl_Dec2Oct.Text" xml:space="preserve">
+    <value>Decimal ↔ Octal Conversion</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Oct.Name" xml:space="preserve">
+    <value>lbl_Dec2Oct</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Oct.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Oct.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Oct.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="lbl_Dec2Hex.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lbl_Dec2Hex.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 263</value>
+  </data>
+  <data name="lbl_Dec2Hex.Size" type="System.Drawing.Size, System.Drawing">
+    <value>198, 15</value>
+  </data>
+  <data name="lbl_Dec2Hex.TabIndex" type="System.Int32, mscorlib">
+    <value>35</value>
+  </data>
+  <data name="lbl_Dec2Hex.Text" xml:space="preserve">
+    <value>Decimal ↔ Hexadecimal Conversion</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Hex.Name" xml:space="preserve">
+    <value>lbl_Dec2Hex</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Hex.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Hex.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lbl_Dec2Hex.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="cmb_Language.Items" xml:space="preserve">
+    <value>en</value>
+  </data>
+  <data name="cmb_Language.Items1" xml:space="preserve">
+    <value>pt-PT</value>
+  </data>
+  <data name="cmb_Language.Location" type="System.Drawing.Point, System.Drawing">
+    <value>431, 39</value>
+  </data>
+  <data name="cmb_Language.Size" type="System.Drawing.Size, System.Drawing">
+    <value>61, 23</value>
+  </data>
+  <data name="cmb_Language.TabIndex" type="System.Int32, mscorlib">
+    <value>36</value>
+  </data>
+  <data name="&gt;&gt;cmb_Language.Name" xml:space="preserve">
+    <value>cmb_Language</value>
+  </data>
+  <data name="&gt;&gt;cmb_Language.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;cmb_Language.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;cmb_Language.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lbl_Language.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbl_Language.Location" type="System.Drawing.Point, System.Drawing">
+    <value>330, 42</value>
+  </data>
+  <data name="lbl_Language.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 20</value>
+  </data>
+  <data name="lbl_Language.TabIndex" type="System.Int32, mscorlib">
+    <value>37</value>
+  </data>
+  <data name="lbl_Language.Text" xml:space="preserve">
+    <value>Language:</value>
+  </data>
+  <data name="lbl_Language.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopRight</value>
+  </data>
+  <data name="&gt;&gt;lbl_Language.Name" xml:space="preserve">
+    <value>lbl_Language</value>
+  </data>
+  <data name="&gt;&gt;lbl_Language.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbl_Language.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lbl_Language.ZOrder" xml:space="preserve">
+    <value>35</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>7, 15</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>540, 349</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Numeral Systems</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>Form1</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
 </root>
