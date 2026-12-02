@@ -362,5 +362,14 @@ MigrationBackup/
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
 
-# Publish folder
+# ============================================================
+# NumeralSystems - Publishing and Releases
+# ============================================================
+
+# Ignore local publishing output
 /publish/
+
+# Track official release archives in the repository root
+!/releases/
+!/releases/**/
+!/releases/**/*.zip
