@@ -18,12 +18,26 @@ The application supports bidirectional conversions between the following numeral
 
 Each conversion can be verified by performing the reverse operation.
 
+## Input Validation and Reliability
+
+NumeralSystems includes input validation and error handling
+to ensure reliable numeral system conversions.
+
+- Validates decimal, binary, octal and hexadecimal input.
+- Rejects invalid characters and unsupported numeric values.
+- Detects integer overflow.
+- Supports non-negative integers from 0 to 2,147,483,647.
+- Displays error messages in English or Portuguese (Portugal).
+- Preserves original conversion implementations as
+  educational references for understanding code evolution
+  and refactoring.
+
 ## Download & Installation
 
 The latest stable version of NumeralSystems is available
 from [GitHub Releases](https://github.com/vitormnfernandes/NumeralSystems/releases/latest).
 
-**Current release:** v1.1.0
+**Current release:** v1.1.1
 
 ### Windows Requirements
 
@@ -33,7 +47,7 @@ from [GitHub Releases](https://github.com/vitormnfernandes/NumeralSystems/releas
 
 ### Installation
 
-1. Download [NumeralSystems v1.1.0 for Windows x64](https://github.com/vitormnfernandes/NumeralSystems/releases/download/v1.1.0/NumeralSystems-v1.1.0-win-x64.zip).
+1. Download [NumeralSystems v1.1.1 for Windows x64](https://github.com/vitormnfernandes/NumeralSystems/releases/download/v1.1.1/NumeralSystems-v1.1.1-win-x64.zip).
 2. Extract the ZIP archive to a folder.
 3. Run `NumeralSystems.exe`.
 
@@ -103,8 +117,8 @@ The publishing process:
 
 1. Builds the application in Release configuration.
 2. Creates a self-contained Windows x64 executable.
-3. Publishes the application to `publish/v1.1.0/win-x64/`.
-4. Creates the distribution archive in `releases/v1.1.0/`.
+3. Publishes the application to `publish/v1.1.1/win-x64/`.
+4. Creates the distribution archive in `releases/v1.1.1/`.
 
 The `publish/` directory is excluded from Git, while
 official ZIP archives in `releases/` are tracked.
@@ -124,8 +138,10 @@ NumeralSystems/
 │   ├── build.ps1
 │   └── publish.ps1
 ├── releases/
-│   └── v1.1.0/
-│       └── NumeralSystems-v1.1.0-win-x64.zip
+│   ├── v1.1.0/
+│   │   └── NumeralSystems-v1.1.0-win-x64.zip
+│   └── v1.1.1/
+│       └── NumeralSystems-v1.1.1-win-x64.zip
 ├── publish/              # Local output (Git ignored)
 ├── images/
 ├── README.md
