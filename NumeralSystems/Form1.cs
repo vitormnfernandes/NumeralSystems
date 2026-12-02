@@ -212,7 +212,7 @@ namespace NumeralSystems {
                 s += o.ToString(); // s = s + o.ToString()
             }
             lbl_Dec2Oct_result.Text = s;*/
-            lbl_Dec2Oct_result.Text = string.Concat(bits);
+            lbl_Dec2Oct_result.Text = string.Concat(octs);
         }
 
         private void btn_Dec2Oct_check_Click(object sender, EventArgs e) {

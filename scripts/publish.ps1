@@ -1,14 +1,14 @@
 
 # ============================================================
 # NumeralSystems - Publish Script
-# Version: 1.1.0
+# Version: 1.1.1
 # Target: Windows x64
 # ============================================================
 # Run with: .\scripts\publish.ps1
 
 $ErrorActionPreference = "Stop"
 
-$Version = "1.1.0"
+$Version = "1.1.1"
 $Runtime = "win-x64"
 
 # Paths
