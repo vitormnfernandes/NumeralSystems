@@ -153,3 +153,4 @@ NumeralSystems/
 This project is licensed under the [MIT License](LICENSE).
 
 You are free to use, modify, and distribute this software for educational, personal, or commercial purposes, subject to the terms of the license.
+
