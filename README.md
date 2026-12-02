@@ -1,6 +1,8 @@
 # Numeral Systems
 
-A simple C# Windows Forms application designed to perform and verify conversions between different numeral systems.
+A simple educational C# Windows Forms application for converting between numeral systems and verifying results through reverse conversion.
+
+The user interface is available in **English** and **Portuguese (Portugal)**.
 
 ![NumeralSystems conversion window](images/numeralsystems.png)
 
@@ -20,7 +22,7 @@ Each conversion can be verified by performing the reverse operation.
 
 The application follows the **Separation of Concerns (SoC)** principle:
 
-- **User Interface (UI):** Handles user interaction, input/output (I/O), and the presentation of conversion results.
+- **User Interface (UI):** Handles user interaction, input/output (I/O), language selection, and the presentation of conversion results.
 - **Processing Logic:** The `NumeralSystems` class encapsulates the conversion algorithms in reusable static methods, independently of the graphical user interface.
 
 This approach promotes:
@@ -40,7 +42,19 @@ This project was developed for educational purposes, demonstrating:
 - Generic collections (`List<int>`);
 - Windows Forms and event-driven programming;
 - Separation of user interface and processing logic;
-- Good programming practices.
+- Good programming practices;
+- Localization using `.resx` resources and user settings.
+
+## Language Support (v1.01)
+
+The application offers a bilingual user interface:
+
+- **English** (default)
+- **Portuguese (Portugal)** (`pt-PT`)
+
+Users can switch languages using the language selector without restarting the application. The selected language is saved in user settings and restored when the application is opened again.
+
+Interface translations use Windows Forms resource files (`.resx`), keeping localized text separate from the conversion algorithms.
 
 ## Technologies
 
@@ -51,7 +65,7 @@ This project was developed for educational purposes, demonstrating:
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
 - **Programming Language:** C#
-- **Framework:** .NET
+- **Framework:** .NET 8 (Windows)
 - **Graphical User Interface:** Windows Forms (WinForms)
 
 ---
