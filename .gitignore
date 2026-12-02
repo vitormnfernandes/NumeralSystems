@@ -363,7 +363,7 @@ MigrationBackup/
 FodyWeavers.xsd
 
 # ============================================================
-# NumeralSystems - Publishing and Releases
+# NumeralSystems - Publishing, Releases and Scripts
 # ============================================================
 
 # Ignore local publishing output
@@ -373,3 +373,6 @@ FodyWeavers.xsd
 !/releases/
 !/releases/**/
 !/releases/**/*.zip
+
+# Scripts
+!/scripts/

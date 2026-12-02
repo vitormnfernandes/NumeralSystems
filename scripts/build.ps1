@@ -3,10 +3,13 @@
 # NumeralSystems - Build Script
 # Version: 1.1.0
 # ============================================================
+# Run with: .\scripts\build.ps1
+
 
 $ErrorActionPreference = "Stop"
 
-$Project = Join-Path $PSScriptRoot "NumeralSystems\NumeralSystems.csproj"
+$SolutionRoot = Split-Path -Parent $PSScriptRoot
+$Project = Join-Path $SolutionRoot "NumeralSystems\NumeralSystems.csproj"
 
 Write-Host ""
 Write-Host "NumeralSystems - Release Build"

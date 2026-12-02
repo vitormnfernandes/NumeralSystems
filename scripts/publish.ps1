@@ -4,6 +4,7 @@
 # Version: 1.1.0
 # Target: Windows x64
 # ============================================================
+# Run with: .\scripts\publish.ps1
 
 $ErrorActionPreference = "Stop"
 
@@ -11,9 +12,10 @@ $Version = "1.1.0"
 $Runtime = "win-x64"
 
 # Paths
-$Project = Join-Path $PSScriptRoot "NumeralSystems\NumeralSystems.csproj"
-$PublishDir = Join-Path $PSScriptRoot "publish\v$Version\$Runtime"
-$ReleaseDir = Join-Path $PSScriptRoot "releases\v$Version"
+$SolutionRoot = Split-Path -Parent $PSScriptRoot
+$Project = Join-Path $SolutionRoot "NumeralSystems\NumeralSystems.csproj"
+$PublishDir = Join-Path $SolutionRoot "publish\v$Version\$Runtime"
+$ReleaseDir = Join-Path $SolutionRoot "releases\v$Version"
 $ZipFile = Join-Path $ReleaseDir "NumeralSystems-v$Version-$Runtime.zip"
 
 Write-Host ""
