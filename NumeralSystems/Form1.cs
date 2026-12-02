@@ -100,10 +100,46 @@ namespace NumeralSystems {
 
             return false;
         }
+        //Issue 3 — Numeric range and overflow
+        private bool TryConvertToDecimal(TextBox textBox, int numberBase, out int value) {
+            value = 0;
+
+            if (!TryGetDigits(textBox, numberBase, out List<int> digits))
+                return false;
+
+            try {
+                value = numberBase switch {
+                    2 => NumeralSystems.ConvertBin2Dec(digits),
+                    8 => NumeralSystems.ConvertOct2Dec(digits),
+                    16 => NumeralSystems.ConvertHex2Dec(digits),
+                    _ => throw new ArgumentOutOfRangeException(nameof(numberBase))
+                };
+
+                return true;
+            } catch (OverflowException) {
+                string message = Properties.Settings.Default.Language == "pt-PT"
+                    ? "O número excede o valor máximo permitido (2147483647)."
+                    : "The number exceeds the maximum allowed value (2147483647).";
+
+                string title = Properties.Settings.Default.Language == "pt-PT"
+                    ? "Número demasiado grande"
+                    : "Number too large";
+
+                MessageBox.Show(message, title,
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+
+                textBox.Focus();
+                textBox.SelectAll();
+
+                return false;
+            }
+        }
 
         // Dec2Bin, Bin2Dec
         private void btn_ConvertDec2Bin_Click(object sender, EventArgs e) {
             //int d = Convert.ToInt32(txt_Decimal.Text);
+            lbl_Dec2Bin_result.Text = "";
+            lbl_Dec2Bin_check.Text = "";
             if (!TryGetDecimal(txt_Decimal, out int d))
                 return;
 
@@ -117,6 +153,7 @@ namespace NumeralSystems {
         }
 
         private void btn_Dec2Bin2_check_Click(object sender, EventArgs e) {
+            if (lbl_Dec2Bin_result.Text == "") return;
             List<int> bits = new List<int>();
             int length = lbl_Dec2Bin_result.Text.Length;
             for (int i = 0; i < length; i++) {
@@ -138,16 +175,20 @@ namespace NumeralSystems {
                 bits.Add((int)ascii - '0'); // converts de 48,49 to 0,1
             }
             bits.Reverse(); // the list is inverted*/
-            if (!TryGetDigits(txt_Binario, 2, out List<int> bits))
+            /*if (!TryGetDigits(txt_Binario, 2, out List<int> bits))
+                return;*/
+            lbl_Bin2Dec_result.Text = "";
+            lbl_Bin2Dec_check.Text = "";
+            if (!TryConvertToDecimal(txt_Binario, 2, out int d))
                 return;
-
-            int d = NumeralSystems.ConvertBin2Dec(bits);
 
             lbl_Bin2Dec_result.Text = d.ToString();
         }
 
         private void btn_Bin2Dec_check_Click(object sender, EventArgs e) {
-            int d = Convert.ToInt32(lbl_Bin2Dec_result.Text);
+            //int d = Convert.ToInt32(lbl_Bin2Dec_result.Text);
+            if (!int.TryParse(lbl_Bin2Dec_result.Text, out int d))
+                return;
 
             List<int> bits = NumeralSystems.ConvertDec2Bin(d);
 
@@ -161,6 +202,8 @@ namespace NumeralSystems {
         // Dec2Oct, Oct2Dec
         private void btn_ConvertDec2Oct_Click(object sender, EventArgs e) {
             //int d = Convert.ToInt32(txt_Decimal2.Text);
+            lbl_Dec2Oct_result.Text = "";
+            lbl_Dec2Oct_check.Text = "";
             if (!TryGetDecimal(txt_Decimal2, out int d))
                 return;
 
@@ -174,6 +217,7 @@ namespace NumeralSystems {
         }
 
         private void btn_Dec2Oct_check_Click(object sender, EventArgs e) {
+            if (lbl_Dec2Oct_result.Text == "") return;
             List<int> octs = new List<int>();
             int length = lbl_Dec2Oct_result.Text.Length;
             for (int i = 0; i < length; i++) {
@@ -195,16 +239,20 @@ namespace NumeralSystems {
                 octs.Add((int)ascii - '0'); // converts de 48-55 to 0-7
             }
             octs.Reverse(); // the list is inverted*/
-            if (!TryGetDigits(txt_Octal, 8, out List<int> octs))
+            /*if (!TryGetDigits(txt_Octal, 8, out List<int> octs))
+                return;*/
+            lbl_Oct2Dec_result.Text = "";
+            lbl_Oct2Dec_check.Text = "";
+            if (!TryConvertToDecimal(txt_Octal, 8, out int d))
                 return;
-
-            int d = NumeralSystems.ConvertOct2Dec(octs);
 
             lbl_Oct2Dec_result.Text = d.ToString();
         }
 
         private void btn_Oct2Dec_check_Click(object sender, EventArgs e) {
-            int d = Convert.ToInt32(lbl_Oct2Dec_result.Text);
+            //int d = Convert.ToInt32(lbl_Oct2Dec_result.Text);
+            if (!int.TryParse(lbl_Oct2Dec_result.Text, out int d))
+                return;
 
             List<int> octs = NumeralSystems.ConvertDec2Oct(d);
 
@@ -218,6 +266,8 @@ namespace NumeralSystems {
         // Dec2Hex, Hex2Dec
         private void btn_ConvertDec2Hex_Click(object sender, EventArgs e) {
             //int d = Convert.ToInt32(txt_Decimal3.Text);
+            lbl_Dec2Hex_result.Text = "";
+            lbl_Dec2Hex_check.Text = "";
             if (!TryGetDecimal(txt_Decimal3, out int d))
                 return;
 
@@ -234,6 +284,7 @@ namespace NumeralSystems {
             lbl_Dec2Hex_result.Text = s;
         }
         private void btn_Dec2Hex_check_Click(object sender, EventArgs e) {
+            if (lbl_Dec2Hex_result.Text == "") return;
             List<int> hexs = new List<int>();
             int length = lbl_Dec2Hex_result.Text.Length;
             for (int i = 0; i < length; i++) {
@@ -262,16 +313,20 @@ namespace NumeralSystems {
                 }
             }
             hexs.Reverse(); // the list is inverted*/
-            if (!TryGetDigits(txt_Hexadecimal, 16, out List<int> hexs))
+            /*if (!TryGetDigits(txt_Hexadecimal, 16, out List<int> hexs))
+                return;*/
+            lbl_Hex2Dec_result.Text = "";
+            lbl_Hex2Dec_check.Text = "";
+            if (!TryConvertToDecimal(txt_Hexadecimal, 16, out int d))
                 return;
-
-            int d = NumeralSystems.ConvertHex2Dec(hexs);
 
             lbl_Hex2Dec_result.Text = d.ToString();
         }
 
         private void btn_Hex2Dec_check_Click(object sender, EventArgs e) {
-            int d = Convert.ToInt32(lbl_Hex2Dec_result.Text);
+            //int d = Convert.ToInt32(lbl_Hex2Dec_result.Text);
+            if (!int.TryParse(lbl_Hex2Dec_result.Text, out int d))
+                return;
 
             List<int> hexs = NumeralSystems.ConvertDec2Hex(d);
 
