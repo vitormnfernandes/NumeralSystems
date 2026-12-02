@@ -23,9 +23,33 @@ namespace NumeralSystems {
 
         }
 
+        // Validation method
+        private bool TryGetDecimal(TextBox textBox, out int value) {
+            if (int.TryParse(textBox.Text, out value) && value >= 0)
+                return true;
+
+            string message = Properties.Settings.Default.Language == "pt-PT"
+                ? "Introduza um número inteiro válido entre 0 e 2147483647."
+                : "Enter a valid integer between 0 and 2147483647.";
+
+            string title = Properties.Settings.Default.Language == "pt-PT"
+                ? "Valor inválido"
+                : "Invalid value";
+
+            MessageBox.Show(message, title,
+                MessageBoxButtons.OK, MessageBoxIcon.Warning);
+
+            textBox.Focus();
+            textBox.SelectAll();
+
+            return false;
+        }
+
         // Dec2Bin, Bin2Dec
         private void btn_ConvertDec2Bin_Click(object sender, EventArgs e) {
-            int d = Convert.ToInt32(txt_Decimal.Text);
+            //int d = Convert.ToInt32(txt_Decimal.Text);
+            if (!TryGetDecimal(txt_Decimal, out int d))
+                return;
 
             List<int> bits = NumeralSystems.ConvertDec2Bin(d);
 
@@ -78,7 +102,9 @@ namespace NumeralSystems {
 
         // Dec2Oct, Oct2Dec
         private void btn_ConvertDec2Oct_Click(object sender, EventArgs e) {
-            int d = Convert.ToInt32(txt_Decimal2.Text);
+            //int d = Convert.ToInt32(txt_Decimal2.Text);
+            if (!TryGetDecimal(txt_Decimal, out int d))
+                return;
 
             List<int> octs = NumeralSystems.ConvertDec2Oct(d);
 
@@ -131,7 +157,9 @@ namespace NumeralSystems {
 
         // Dec2Hex, Hex2Dec
         private void btn_ConvertDec2Hex_Click(object sender, EventArgs e) {
-            int d = Convert.ToInt32(txt_Decimal3.Text);
+            //int d = Convert.ToInt32(txt_Decimal3.Text);
+            if (!TryGetDecimal(txt_Decimal, out int d))
+                return;
 
             List<int> hexs = NumeralSystems.ConvertDec2Hex(d);
 
@@ -195,7 +223,8 @@ namespace NumeralSystems {
             }
             lbl_Hex2Dec_check.Text = s;
         }
-        // pt-PT
+        
+        // Localization: en/pt-PT
         private void ChangeLanguage(string language) {
             CultureInfo culture = new CultureInfo(language);
 
@@ -228,6 +257,7 @@ namespace NumeralSystems {
             Properties.Settings.Default.Language = language;
             Properties.Settings.Default.Save();
         }
+
         // tab order for all objects
         void SetTabOrder() {
             System.Diagnostics.Debug.WriteLine("SetTabOrder executed!");
