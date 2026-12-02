@@ -45,7 +45,7 @@ This project was developed for educational purposes, demonstrating:
 - Good programming practices;
 - Localization using `.resx` resources and user settings.
 
-## Language Support (v1.01)
+## Language Support
 
 The application offers a bilingual user interface:
 
@@ -55,6 +55,82 @@ The application offers a bilingual user interface:
 Users can switch languages using the language selector without restarting the application. The selected language is saved in user settings and restored when the application is opened again.
 
 Interface translations use Windows Forms resource files (`.resx`), keeping localized text separate from the conversion algorithms.
+
+## Download & Installation
+
+The latest stable version of NumeralSystems is available
+from [GitHub Releases](https://github.com/vitormnfernandes/NumeralSystems/releases/latest).
+
+**Current release:** v1.1.0
+
+### Windows Requirements
+
+- Windows 10/11 (64-bit)
+- No separate .NET runtime installation required
+- No installation required (portable application)
+
+### Installation
+
+1. Download [NumeralSystems v1.1.0 for Windows x64](https://github.com/vitormnfernandes/NumeralSystems/releases/download/v1.1.0/NumeralSystems-v1.1.0-win-x64.zip).
+2. Extract the ZIP archive to a folder.
+3. Run `NumeralSystems.exe`.
+
+## Building & Publishing
+
+The repository includes PowerShell scripts to automate
+building and publishing the application.
+
+### Build
+
+From the solution root, run:
+
+```powershell
+.\scripts\build.ps1
+```
+
+This compiles the application in Release configuration.
+
+### Publish
+
+To generate a self-contained Windows x64 executable
+and create the distribution ZIP:
+
+```powershell
+.\scripts\publish.ps1
+```
+
+The publishing process:
+
+1. Builds the application in Release configuration.
+2. Creates a self-contained Windows x64 executable.
+3. Publishes the application to `publish/v1.1.0/win-x64/`.
+4. Creates the distribution archive in `releases/v1.1.0/`.
+
+The `publish/` directory is excluded from Git, while
+official ZIP archives in `releases/` are tracked.
+
+## Project Structure
+
+```text
+NumeralSystems/
+├── NumeralSystems.sln
+├── NumeralSystems/
+│   ├── NumeralSystems.csproj
+│   ├── NumeralSystems.cs
+│   ├── Form1.cs
+│   ├── Form1.resx
+│   └── Form1.pt-PT.resx
+├── scripts/
+│   ├── build.ps1
+│   └── publish.ps1
+├── releases/
+│   └── v1.1.0/
+│       └── NumeralSystems-v1.1.0-win-x64.zip
+├── publish/              # Local output (Git ignored)
+├── images/
+├── README.md
+└── LICENSE
+```
 
 ## Technologies
 
