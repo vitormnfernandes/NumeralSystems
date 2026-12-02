@@ -18,6 +18,25 @@ The application supports bidirectional conversions between the following numeral
 
 Each conversion can be verified by performing the reverse operation.
 
+## Download & Installation
+
+The latest stable version of NumeralSystems is available
+from [GitHub Releases](https://github.com/vitormnfernandes/NumeralSystems/releases/latest).
+
+**Current release:** v1.1.0
+
+### Windows Requirements
+
+- Windows 10/11 (64-bit)
+- No separate .NET runtime installation required
+- No installation required (portable application)
+
+### Installation
+
+1. Download [NumeralSystems v1.1.0 for Windows x64](https://github.com/vitormnfernandes/NumeralSystems/releases/download/v1.1.0/NumeralSystems-v1.1.0-win-x64.zip).
+2. Extract the ZIP archive to a folder.
+3. Run `NumeralSystems.exe`.
+
 ## Code Structure
 
 The application follows the **Separation of Concerns (SoC)** principle:
@@ -55,25 +74,6 @@ The application offers a bilingual user interface:
 Users can switch languages using the language selector without restarting the application. The selected language is saved in user settings and restored when the application is opened again.
 
 Interface translations use Windows Forms resource files (`.resx`), keeping localized text separate from the conversion algorithms.
-
-## Download & Installation
-
-The latest stable version of NumeralSystems is available
-from [GitHub Releases](https://github.com/vitormnfernandes/NumeralSystems/releases/latest).
-
-**Current release:** v1.1.0
-
-### Windows Requirements
-
-- Windows 10/11 (64-bit)
-- No separate .NET runtime installation required
-- No installation required (portable application)
-
-### Installation
-
-1. Download [NumeralSystems v1.1.0 for Windows x64](https://github.com/vitormnfernandes/NumeralSystems/releases/download/v1.1.0/NumeralSystems-v1.1.0-win-x64.zip).
-2. Extract the ZIP archive to a folder.
-3. Run `NumeralSystems.exe`.
 
 ## Building & Publishing
 
@@ -135,7 +135,7 @@ NumeralSystems/
 ## Technologies
 
 ![Language](https://img.shields.io/badge/Language-C%23-512BD4)
-![Framework](https://img.shields.io/badge/Framework-.NET-512BD4)
+![.NET](https://img.shields.io/badge/.NET-8.0-512BD4)
 ![GUI](https://img.shields.io/badge/GUI-Windows%20Forms-0078D4)
 ![Purpose](https://img.shields.io/badge/Purpose-Education-success)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
