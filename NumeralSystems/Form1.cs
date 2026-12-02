@@ -23,7 +23,7 @@ namespace NumeralSystems {
 
         }
 
-        // Validation method
+        // Issue 1 — Invalid input handling
         private bool TryGetDecimal(TextBox textBox, out int value) {
             if (int.TryParse(textBox.Text, out value) && value >= 0)
                 return true;
@@ -31,6 +31,62 @@ namespace NumeralSystems {
             string message = Properties.Settings.Default.Language == "pt-PT"
                 ? "Introduza um número inteiro válido entre 0 e 2147483647."
                 : "Enter a valid integer between 0 and 2147483647.";
+
+            string title = Properties.Settings.Default.Language == "pt-PT"
+                ? "Valor inválido"
+                : "Invalid value";
+
+            MessageBox.Show(message, title,
+                MessageBoxButtons.OK, MessageBoxIcon.Warning);
+
+            textBox.Focus();
+            textBox.SelectAll();
+
+            return false;
+        }
+
+        // Issue 2 — Invalid digits are accepted
+        private bool TryGetDigits(TextBox textBox, int numberBase, out List<int> digits) {
+            digits = new List<int>();
+
+            string input = textBox.Text.Trim().ToUpperInvariant();
+
+            if (input.Length > 0) {
+                foreach (char c in input) {
+                    int digit;
+
+                    if (c >= '0' && c <= '9')
+                        digit = c - '0';
+                    else if (c >= 'A' && c <= 'F')
+                        digit = c - 'A' + 10;
+                    else
+                        digit = -1;
+
+                    if (digit < 0 || digit >= numberBase) {
+                        digits.Clear();
+                        break;
+                    }
+
+                    digits.Add(digit);
+                }
+            }
+
+            if (digits.Count > 0) {
+                // Existing conversion methods expect reversed digits.
+                digits.Reverse();
+                return true;
+            }
+
+            string baseName = numberBase switch {
+                2 => "binary",
+                8 => "octal",
+                16 => "hexadecimal",
+                _ => "numeral"
+            };
+
+            string message = Properties.Settings.Default.Language == "pt-PT"
+                ? $"Introduza um número válido na base {numberBase}."
+                : $"Enter a valid {baseName} number.";
 
             string title = Properties.Settings.Default.Language == "pt-PT"
                 ? "Valor inválido"
@@ -75,13 +131,15 @@ namespace NumeralSystems {
         }
 
         private void btn_ConvertBin2Dec_Click(object sender, EventArgs e) {
-            List<int> bits = new List<int>();
+            /*List<int> bits = new List<int>();
             int length = txt_Binario.Text.Length;
             for (int i = 0; i < length; i++) {
                 char ascii = txt_Binario.Text[i]; // ASCII code
                 bits.Add((int)ascii - '0'); // converts de 48,49 to 0,1
             }
-            bits.Reverse(); // the list is inverted
+            bits.Reverse(); // the list is inverted*/
+            if (!TryGetDigits(txt_Binario, 2, out List<int> bits))
+                return;
 
             int d = NumeralSystems.ConvertBin2Dec(bits);
 
@@ -103,7 +161,7 @@ namespace NumeralSystems {
         // Dec2Oct, Oct2Dec
         private void btn_ConvertDec2Oct_Click(object sender, EventArgs e) {
             //int d = Convert.ToInt32(txt_Decimal2.Text);
-            if (!TryGetDecimal(txt_Decimal, out int d))
+            if (!TryGetDecimal(txt_Decimal2, out int d))
                 return;
 
             List<int> octs = NumeralSystems.ConvertDec2Oct(d);
@@ -130,13 +188,15 @@ namespace NumeralSystems {
         }
 
         private void btn_ConvertOct2Dec_Click(object sender, EventArgs e) {
-            List<int> octs = new List<int>();
+            /*List<int> octs = new List<int>();
             int length = txt_Octal.Text.Length;
             for (int i = 0; i < length; i++) {
                 char ascii = txt_Octal.Text[i]; // ASCII code
                 octs.Add((int)ascii - '0'); // converts de 48-55 to 0-7
             }
-            octs.Reverse(); // the list is inverted
+            octs.Reverse(); // the list is inverted*/
+            if (!TryGetDigits(txt_Octal, 8, out List<int> octs))
+                return;
 
             int d = NumeralSystems.ConvertOct2Dec(octs);
 
@@ -158,7 +218,7 @@ namespace NumeralSystems {
         // Dec2Hex, Hex2Dec
         private void btn_ConvertDec2Hex_Click(object sender, EventArgs e) {
             //int d = Convert.ToInt32(txt_Decimal3.Text);
-            if (!TryGetDecimal(txt_Decimal, out int d))
+            if (!TryGetDecimal(txt_Decimal3, out int d))
                 return;
 
             List<int> hexs = NumeralSystems.ConvertDec2Hex(d);
@@ -191,7 +251,7 @@ namespace NumeralSystems {
             lbl_Dec2Hex_check.Text = d.ToString();
         }
         private void btn_ConvertHex2Dec_Click(object sender, EventArgs e) {
-            List<int> hexs = new List<int>();
+            /*List<int> hexs = new List<int>();
             int length = txt_Hexadecimal.Text.Length;
             for (int i = 0; i < length; i++) {
                 char ascii = txt_Hexadecimal.Text[i]; // ASCII code
@@ -201,7 +261,9 @@ namespace NumeralSystems {
                     hexs.Add((int)ascii - 'A' + 10); // converter de 65-70 to 'A' to 'F'
                 }
             }
-            hexs.Reverse(); // the list is inverted
+            hexs.Reverse(); // the list is inverted*/
+            if (!TryGetDigits(txt_Hexadecimal, 16, out List<int> hexs))
+                return;
 
             int d = NumeralSystems.ConvertHex2Dec(hexs);
 
